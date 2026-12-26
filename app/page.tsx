@@ -2,6 +2,8 @@ import {
   ArrowDownRight,
   ArrowUpRight,
   Github,
+  Linkedin,
+  Mail,
   MoveUpRight,
 } from "lucide-react";
 
@@ -89,6 +91,7 @@ export default function Home() {
         <nav aria-label="Navigasi utama">
           <a href="#about">Tentang</a>
           <a href="#work">Proyek</a>
+          <a href="#design">Desain</a>
           <a href="#experience">Pengalaman</a>
           <a href="#contact">Kontak</a>
         </nav>
@@ -99,17 +102,18 @@ export default function Home() {
 
       <section className="hero section-shell" id="home">
         <div className="eyebrow"><span className="status-dot" /> PORTFOLIO / 2026</div>
-        <p className="hero-kicker">Halo, saya Mochamad Faisal.</p>
+        <p className="hero-kicker">Mahasiswa Teknik Informatika · Mencari kesempatan magang</p>
         <h1>
-          I build useful
+          Aspiring Software
           <br />
-          things for the <em>web.</em>
+          <em>Developer.</em>
         </h1>
         <div className="hero-bottom">
           <p className="hero-copy">
-            Web &amp; Backend Developer yang berfokus pada pengembangan aplikasi,
-            API, dan sistem berbasis data. Senang mengubah kebutuhan nyata
-            menjadi solusi digital yang terstruktur.
+            Mahasiswa Teknik Informatika yang sedang mencari kesempatan magang
+            di bidang software development. Saya tertarik pada pengembangan web,
+            backend, API, dan pengelolaan data, serta senang belajar lewat proyek
+            yang menyelesaikan kebutuhan nyata.
           </p>
           <a className="text-link" href="#work">
             Lihat proyek pilihan <ArrowDownRight size={17} />
@@ -117,7 +121,7 @@ export default function Home() {
         </div>
         <div className="hero-meta">
           <span>BASED IN INDONESIA</span>
-          <span>WEB DEVELOPMENT / BACKEND</span>
+          <span>OPEN TO SOFTWARE DEVELOPMENT INTERNSHIP</span>
           <span>SELECTED DEVELOPMENT WORK</span>
         </div>
       </section>
@@ -148,6 +152,9 @@ export default function Home() {
             <div className="social-links">
               <a href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">
                 <Github size={16} /> GitHub <MoveUpRight size={13} />
+              </a>
+              <a href="https://www.linkedin.com/in/mochamadfaisall/" target="_blank" rel="noreferrer">
+                <Linkedin size={16} /> LinkedIn <MoveUpRight size={13} />
               </a>
             </div>
           </div>
@@ -183,9 +190,96 @@ export default function Home() {
         </p>
       </section>
 
+      <section className="content-section section-shell case-study-section" id="case-study">
+        <div className="section-heading">
+          <span className="section-index">03 / CASE STUDY</span>
+          <h2>Behind the <em>build.</em></h2>
+        </div>
+        <div className="case-study-intro">
+          <div>
+            <p className="project-type">ALUMNI LEMHANNAS · WEB &amp; MOBILE PLATFORM</p>
+            <h3>Menghubungkan layanan alumni dan kebutuhan administrasi dalam satu platform.</h3>
+          </div>
+          <p>
+            Proyek ini berangkat dari kebutuhan untuk mengelola data alumni,
+            layanan akun, dan alur administrasi melalui sistem digital yang
+            dapat diakses dari web maupun perangkat mobile.
+          </p>
+        </div>
+        <div className="case-study-grid">
+          <article>
+            <span>01 / CHALLENGE</span>
+            <h4>Kebutuhan yang beragam</h4>
+            <p>
+              Data alumni dan proses administrasi membutuhkan struktur yang
+              jelas. Pengguna alumni dan administrator juga memiliki kebutuhan
+              serta tingkat akses yang berbeda.
+            </p>
+          </article>
+          <article>
+            <span>02 / APPROACH</span>
+            <h4>Alur dan akses terstruktur</h4>
+            <p>
+              Platform dibangun dengan layanan web dan mobile, API di sisi
+              server, basis data relasional, serta autentikasi dan otorisasi
+              berdasarkan peran pengguna.
+            </p>
+          </article>
+          <article>
+            <span>03 / MY CONTRIBUTION</span>
+            <h4>Backend dan integrasi</h4>
+            <p>
+              Saya mengembangkan backend dan API, mengintegrasikan PostgreSQL,
+              serta mengerjakan alur login, session, dan pembatasan akses
+              Admin maupun Superadmin.
+            </p>
+          </article>
+          <article>
+            <span>04 / LEARNING</span>
+            <h4>Pengembangan berkelanjutan</h4>
+            <p>
+              Proyek ini memperkuat pemahaman saya tentang pengelolaan data,
+              keamanan akses, pengujian, dan koordinasi kebutuhan antara
+              antarmuka web dan mobile.
+            </p>
+          </article>
+        </div>
+        <p className="private-note">
+          Deskripsi ini merupakan ringkasan portfolio. Detail implementasi,
+          data pengguna, dan source code tetap berada di lingkungan privat.
+        </p>
+      </section>
+
+      <section className="content-section section-shell" id="design">
+        <div className="section-heading">
+          <span className="section-index">04 / DESIGN</span>
+          <h2>Design &amp; <em>Figma.</em></h2>
+        </div>
+        <div className="design-grid">
+          <div className="design-statement">
+            <span className="design-label">UI / UX EXPLORATION</span>
+            <h3>Good interfaces start with understanding the user.</h3>
+          </div>
+          <div className="design-copy">
+            <p>
+              Saya menggunakan Figma untuk mengeksplorasi struktur antarmuka
+              dan menyusun pengalaman pengguna sebelum masuk ke tahap
+              implementasi. Saya pernah mengerjakan rancangan UI/UX untuk
+              Platform Pembelajaran Interaktif dengan pendekatan
+              Problem-Based Learning.
+            </p>
+            <div className="design-steps">
+              <span>01 <b>Understand</b><small>Memahami kebutuhan pengguna</small></span>
+              <span>02 <b>Structure</b><small>Menyusun alur dan hierarki</small></span>
+              <span>03 <b>Explore</b><small>Mengeksplorasi tampilan di Figma</small></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="content-section section-shell" id="skills">
         <div className="section-heading">
-          <span className="section-index">03 / TOOLKIT</span>
+          <span className="section-index">05 / TOOLKIT</span>
           <h2>Tools &amp; <em>skills.</em></h2>
         </div>
         <div className="skills-list">
@@ -200,7 +294,7 @@ export default function Home() {
 
       <section className="content-section section-shell" id="experience">
         <div className="section-heading">
-          <span className="section-index">04 / BACKGROUND</span>
+          <span className="section-index">06 / BACKGROUND</span>
           <h2>Experience &amp; <em>education.</em></h2>
         </div>
         <div className="background-grid">
@@ -257,7 +351,7 @@ export default function Home() {
 
       <section className="contact-section" id="contact">
         <div className="contact-inner">
-          <span className="section-index">05 / CONTACT</span>
+          <span className="section-index">07 / CONTACT</span>
           <div className="contact-layout">
             <div>
               <p className="contact-kicker">Punya ide, proyek, atau kesempatan menarik?</p>
@@ -265,14 +359,22 @@ export default function Home() {
             </div>
             <div className="contact-aside">
               <p>
-                Saya terbuka untuk terhubung, berdiskusi tentang pengembangan
-                web, maupun kesempatan berkolaborasi. Untuk saat ini, hubungi
-                saya melalui profil GitHub.
+                Saya terbuka untuk kesempatan magang, kolaborasi, dan diskusi
+                seputar pengembangan software. Silakan hubungi saya melalui
+                email atau temukan profil profesional saya di bawah ini.
               </p>
-              <a className="contact-link" href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">
-                <Github size={17} /> Connect on GitHub <ArrowUpRight size={17} />
-              </a>
-              <span className="contact-note">GITHUB.COM/MCHMDFSL</span>
+              <div className="contact-links">
+                <a className="contact-link" href="mailto:mochamadf413@gmail.com">
+                  <Mail size={17} /> Email me <ArrowUpRight size={17} />
+                </a>
+                <a className="contact-link" href="https://www.linkedin.com/in/mochamadfaisall/" target="_blank" rel="noreferrer">
+                  <Linkedin size={17} /> LinkedIn <ArrowUpRight size={17} />
+                </a>
+                <a className="contact-link" href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">
+                  <Github size={17} /> GitHub <ArrowUpRight size={17} />
+                </a>
+              </div>
+              <span className="contact-note">MOCHAMADF413@GMAIL.COM</span>
             </div>
           </div>
         </div>
