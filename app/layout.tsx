@@ -15,11 +15,11 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mochamad Faisal | Calon Software Developer",
+  title: "Mochamad Faisal | Calon Pengembang Perangkat Lunak",
   description:
     "Portofolio Mochamad Faisal, mahasiswa Teknik Informatika yang berfokus pada pengembangan web dan backend. Proyek, keahlian, pengalaman, dan pendidikan.",
   openGraph: {
-    title: "Mochamad Faisal | Calon Software Developer",
+    title: "Mochamad Faisal | Calon Pengembang Perangkat Lunak",
     description: "Proyek pilihan, keahlian teknis, dan latar belakang profesional.",
     type: "website",
   },
