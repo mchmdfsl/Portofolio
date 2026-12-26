@@ -107,9 +107,9 @@ export default function Home() {
         <div className="eyebrow"><span className="status-dot" /> PORTFOLIO / 2026</div>
         <p className="hero-kicker">Mahasiswa Teknik Informatika · Mencari kesempatan magang</p>
         <h1>
-          Aspiring Software
+          Calon Pengembang
           <br />
-          <em>Developer.</em>
+          <em>Perangkat Lunak.</em>
         </h1>
         <div className="hero-bottom">
           <p className="hero-copy">
@@ -269,7 +269,7 @@ export default function Home() {
               dan menyusun pengalaman pengguna sebelum masuk ke tahap
               implementasi. Saya pernah mengerjakan rancangan UI/UX untuk
               Platform Pembelajaran Interaktif dengan pendekatan
-              Problem-Based Learning.
+              pembelajaran berbasis masalah (Problem-Based Learning).
             </p>
             <div className="design-steps">
               <span>01 <b>Pahami</b><small>Memahami kebutuhan pengguna</small></span>
