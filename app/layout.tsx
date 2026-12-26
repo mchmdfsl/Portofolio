@@ -18,7 +18,6 @@ export const metadata: Metadata = {
   title: "Mochamad Faisal | Web & Backend Developer",
   description:
     "Portfolio Mochamad Faisal, Web & Backend Developer. Selected projects, technical skills, experience, and education.",
-  metadataBase: new URL("https://mchmdfsl.github.io"),
   openGraph: {
     title: "Mochamad Faisal | Web & Backend Developer",
     description: "Selected work, technical skills, and professional background.",
