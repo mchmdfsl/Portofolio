@@ -302,3 +302,11 @@ h1 em, h2 em { color: var(--plum); font-style: normal; }
   .case-study-grid { column-gap: 0; }
   .contact-links { flex-direction: column; align-items: flex-start; }
 }
+
+.timeline-period {
+  margin: 0 0 7px;
+  color: #9a9099;
+  font-family: var(--font-mono), monospace;
+  font-size: 9px;
+  letter-spacing: .035em;
+}
