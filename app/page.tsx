@@ -10,13 +10,13 @@ import {
 const projects = [
   {
     number: "01",
-    name: "Alumni Lemhannas",
-    type: "WEB APPLICATION · MOBILE APPLICATION",
+    name: "Sistem Informasi Alumni",
+    type: "APLIKASI WEB · APLIKASI MOBILE",
     description:
       "Platform web dan mobile untuk mendukung pengelolaan data alumni dan administrasi kelembagaan. Saya mengembangkan backend dan API, serta menangani autentikasi dan pengaturan hak akses Admin dan Superadmin.",
     stack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Flutter"],
     href: "https://github.com/mchmdfsl/alumni-lemhannas-portfolio",
-    label: "Baca dokumentasi proyek",
+    label: "Lihat repository",
   },
   {
     number: "02",
@@ -26,16 +26,16 @@ const projects = [
       "Pengembangan website perusahaan yang responsif, mencakup struktur halaman, navigasi, dan interaksi front-end. Saya juga melakukan sejumlah perbaikan untuk pengalaman pengguna dan pemeliharaan.",
     stack: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     href: "https://github.com/mchmdfsl/gloftech-portfolio",
-    label: "Baca dokumentasi proyek",
+    label: "Lihat repository",
   },
 ];
 
 const skills = [
-  { group: "LANGUAGES", items: "JavaScript · TypeScript · SQL · HTML · CSS" },
-  { group: "BACKEND", items: "Node.js · REST API · Authentication · Authorization" },
-  { group: "DATABASE", items: "PostgreSQL · Neon" },
-  { group: "TOOLS", items: "Git · GitHub · Figma" },
-  { group: "IN DEVELOPMENT", items: "Flutter · Dart" },
+  { group: "BAHASA PEMROGRAMAN", items: "JavaScript · TypeScript · SQL · HTML · CSS" },
+  { group: "PENGEMBANGAN BACKEND", items: "Node.js · REST API · Authentication · Authorization" },
+  { group: "BASIS DATA", items: "PostgreSQL · Neon" },
+  { group: "PERANGKAT", items: "Git · GitHub · Figma" },
+  { group: "SEDANG DIPELAJARI", items: "Flutter · Dart" },
 ];
 
 const experience = [
@@ -92,7 +92,7 @@ export default function Home() {
           MF<span>.</span>
         </a>
         <nav aria-label="Navigasi utama">
-          <a href="#about">Tentang</a>
+          <a href="#about">Tentang saya</a>
           <a href="#work">Proyek</a>
           <a href="#design">Desain</a>
           <a href="#experience">Pengalaman</a>
@@ -123,16 +123,16 @@ export default function Home() {
           </a>
         </div>
         <div className="hero-meta">
-          <span>BASED IN INDONESIA</span>
-          <span>OPEN TO SOFTWARE DEVELOPMENT INTERNSHIP</span>
-          <span>SELECTED DEVELOPMENT WORK</span>
+          <span>BERDOMISILI DI INDONESIA</span>
+          <span>TERBUKA UNTUK MAGANG PENGEMBANGAN PERANGKAT LUNAK</span>
+          <span>PROYEK PENGEMBANGAN PILIHAN</span>
         </div>
       </section>
 
       <section className="content-section section-shell" id="about">
         <div className="section-heading">
-          <span className="section-index">01 / ABOUT</span>
-          <h2>About <em>me.</em></h2>
+          <span className="section-index">01 / TENTANG</span>
+          <h2>Tentang <em>saya.</em></h2>
         </div>
         <div className="about-grid">
           <p className="about-lead">
@@ -166,8 +166,8 @@ export default function Home() {
 
       <section className="content-section section-shell" id="work">
         <div className="section-heading">
-          <span className="section-index">02 / SELECTED WORK</span>
-          <h2>Selected <em>projects.</em></h2>
+          <span className="section-index">02 / PROYEK PILIHAN</span>
+          <h2>Proyek <em>pilihan.</em></h2>
         </div>
         <div className="project-list">
           {projects.map((project) => (
@@ -195,12 +195,12 @@ export default function Home() {
 
       <section className="content-section section-shell case-study-section" id="case-study">
         <div className="section-heading">
-          <span className="section-index">03 / CASE STUDY</span>
-          <h2>Behind the <em>build.</em></h2>
+          <span className="section-index">03 / STUDI KASUS</span>
+          <h2>Di balik <em>pengembangan.</em></h2>
         </div>
         <div className="case-study-intro">
           <div>
-            <p className="project-type">ALUMNI LEMHANNAS · WEB &amp; MOBILE PLATFORM</p>
+            <p className="project-type">SISTEM INFORMASI ALUMNI · WEB &amp; MOBILE</p>
             <h3>Menghubungkan layanan alumni dan kebutuhan administrasi dalam satu platform.</h3>
           </div>
           <p>
@@ -211,7 +211,7 @@ export default function Home() {
         </div>
         <div className="case-study-grid">
           <article>
-            <span>01 / CHALLENGE</span>
+            <span>01 / TANTANGAN</span>
             <h4>Kebutuhan yang beragam</h4>
             <p>
               Data alumni dan proses administrasi membutuhkan struktur yang
@@ -220,7 +220,7 @@ export default function Home() {
             </p>
           </article>
           <article>
-            <span>02 / APPROACH</span>
+            <span>02 / PENDEKATAN</span>
             <h4>Alur dan akses terstruktur</h4>
             <p>
               Platform dibangun dengan layanan web dan mobile, API di sisi
@@ -229,7 +229,7 @@ export default function Home() {
             </p>
           </article>
           <article>
-            <span>03 / MY CONTRIBUTION</span>
+            <span>03 / KONTRIBUSI SAYA</span>
             <h4>Backend dan integrasi</h4>
             <p>
               Saya mengembangkan backend dan API, mengintegrasikan PostgreSQL,
@@ -238,7 +238,7 @@ export default function Home() {
             </p>
           </article>
           <article>
-            <span>04 / LEARNING</span>
+            <span>04 / PEMBELAJARAN</span>
             <h4>Pengembangan berkelanjutan</h4>
             <p>
               Proyek ini memperkuat pemahaman saya tentang pengelolaan data,
@@ -255,13 +255,13 @@ export default function Home() {
 
       <section className="content-section section-shell" id="design">
         <div className="section-heading">
-          <span className="section-index">04 / DESIGN</span>
-          <h2>Design &amp; <em>Figma.</em></h2>
+          <span className="section-index">04 / DESAIN</span>
+          <h2>Desain &amp; <em>Figma.</em></h2>
         </div>
         <div className="design-grid">
           <div className="design-statement">
-            <span className="design-label">UI / UX EXPLORATION</span>
-            <h3>Good interfaces start with understanding the user.</h3>
+            <span className="design-label">EKSPLORASI UI / UX</span>
+            <h3>Antarmuka yang baik dimulai dari memahami pengguna.</h3>
           </div>
           <div className="design-copy">
             <p>
@@ -272,9 +272,9 @@ export default function Home() {
               Problem-Based Learning.
             </p>
             <div className="design-steps">
-              <span>01 <b>Understand</b><small>Memahami kebutuhan pengguna</small></span>
-              <span>02 <b>Structure</b><small>Menyusun alur dan hierarki</small></span>
-              <span>03 <b>Explore</b><small>Mengeksplorasi tampilan di Figma</small></span>
+              <span>01 <b>Pahami</b><small>Memahami kebutuhan pengguna</small></span>
+              <span>02 <b>Susun</b><small>Menyusun alur dan hierarki</small></span>
+              <span>03 <b>Eksplorasi</b><small>Mengeksplorasi tampilan di Figma</small></span>
             </div>
           </div>
         </div>
@@ -282,8 +282,8 @@ export default function Home() {
 
       <section className="content-section section-shell" id="skills">
         <div className="section-heading">
-          <span className="section-index">05 / TOOLKIT</span>
-          <h2>Tools &amp; <em>skills.</em></h2>
+          <span className="section-index">05 / KEAHLIAN</span>
+          <h2>Keahlian &amp; <em>perangkat.</em></h2>
         </div>
         <div className="skills-list">
           {skills.map((skill) => (
@@ -297,12 +297,12 @@ export default function Home() {
 
       <section className="content-section section-shell" id="experience">
         <div className="section-heading">
-          <span className="section-index">06 / BACKGROUND</span>
-          <h2>Experience &amp; <em>education.</em></h2>
+          <span className="section-index">06 / LATAR BELAKANG</span>
+          <h2>Pengalaman &amp; <em>pendidikan.</em></h2>
         </div>
         <div className="background-grid">
           <div>
-            <p className="column-label">WORK EXPERIENCE</p>
+            <p className="column-label">PENGALAMAN KERJA</p>
             <div className="timeline">
               {experience.map((item) => (
                 <article className="timeline-item" key={item.organization}>
@@ -319,7 +319,7 @@ export default function Home() {
                 </article>
               ))}
             </div>
-            <p className="column-label supporting-label">TRANSFERABLE EXPERIENCE</p>
+            <p className="column-label supporting-label">PENGALAMAN PENDUKUNG</p>
             <div className="supporting-list">
               {supportingExperience.map((item) => (
                 <article className="supporting-item" key={item.title}>
@@ -330,7 +330,7 @@ export default function Home() {
             </div>
           </div>
           <div>
-            <p className="column-label">EDUCATION</p>
+            <p className="column-label">PENDIDIKAN</p>
             <div className="timeline">
               <article className="timeline-item">
                 <span className="timeline-mark" />
@@ -355,11 +355,11 @@ export default function Home() {
 
       <section className="contact-section" id="contact">
         <div className="contact-inner">
-          <span className="section-index">07 / CONTACT</span>
+          <span className="section-index">07 / KONTAK</span>
           <div className="contact-layout">
             <div>
               <p className="contact-kicker">Punya ide, proyek, atau kesempatan menarik?</p>
-              <h2>Let&apos;s make<br /><em>something useful.</em></h2>
+              <h2>Mari buat<br /><em>sesuatu yang bermanfaat.</em></h2>
             </div>
             <div className="contact-aside">
               <p>
@@ -369,7 +369,7 @@ export default function Home() {
               </p>
               <div className="contact-links">
                 <a className="contact-link" href="mailto:mochamadf413@gmail.com">
-                  <Mail size={17} /> Email me <ArrowUpRight size={17} />
+                  <Mail size={17} /> Kirim email <ArrowUpRight size={17} />
                 </a>
                 <a className="contact-link" href="https://www.linkedin.com/in/mochamadfaisall/" target="_blank" rel="noreferrer">
                   <Linkedin size={17} /> LinkedIn <ArrowUpRight size={17} />
@@ -386,8 +386,8 @@ export default function Home() {
 
       <footer className="site-footer section-shell">
         <span>© 2026 MOCHAMAD FAISAL</span>
-        <span>DESIGNED &amp; BUILT WITH INTENTION.</span>
-        <a href="#home">BACK TO TOP ↑</a>
+        <span>DIRANCANG DAN DIBANGUN DENGAN TUJUAN.</span>
+        <a href="#home">KEMBALI KE ATAS ↑</a>
       </footer>
     </main>
   );
