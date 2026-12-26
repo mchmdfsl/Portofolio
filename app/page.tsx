@@ -2,8 +2,6 @@ import {
   ArrowDownRight,
   ArrowUpRight,
   Github,
-  Linkedin,
-  Mail,
   MoveUpRight,
 } from "lucide-react";
 
@@ -95,7 +93,7 @@ export default function Home() {
         <div className="hero-meta">
           <span>BASED IN INDONESIA</span>
           <span>WEB DEVELOPMENT / BACKEND</span>
-          <span>OPEN TO OPPORTUNITIES</span>
+          <span>SELECTED DEVELOPMENT WORK</span>
         </div>
       </section>
 
@@ -124,9 +122,6 @@ export default function Home() {
             <div className="social-links">
               <a href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">
                 <Github size={16} /> GitHub <MoveUpRight size={13} />
-              </a>
-              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
-                <Linkedin size={16} /> LinkedIn <MoveUpRight size={13} />
               </a>
             </div>
           </div>
@@ -226,12 +221,11 @@ export default function Home() {
         <span className="section-index">05 / CONTACT</span>
         <p className="contact-kicker">Punya ide atau kesempatan menarik?</p>
         <h2>Let&apos;s make<br /><em>something useful.</em></h2>
-        <a className="contact-link" href="mailto:EMAIL_KAMU">
-          Hubungi saya <Mail size={17} />
+        <a className="contact-link" href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">
+          Connect via GitHub <ArrowUpRight size={17} />
         </a>
         <div className="contact-socials">
           <a href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">GITHUB <ArrowUpRight size={13} /></a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN <ArrowUpRight size={13} /></a>
         </div>
       </section>
 
