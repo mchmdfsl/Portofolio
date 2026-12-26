@@ -40,17 +40,42 @@ const experience = [
   {
     role: "Admin Legal",
     organization: "EasyLegal",
-    detail: "Pengalaman administrasi legal dan pengelolaan dokumen.",
+    detail:
+      "Menangani kebutuhan administrasi legal dan membantu pengelolaan dokumen agar informasi tersusun dengan rapi.",
+    focus: ["Administrasi dokumen", "Ketelitian data", "Dukungan operasional"],
   },
   {
     role: "Admin Online",
     organization: "Kedai Bagaspati",
-    detail: "Pengelolaan aktivitas toko online dan komunikasi pelanggan.",
+    detail:
+      "Mendukung operasional toko online, termasuk komunikasi dengan pelanggan dan pengelolaan kebutuhan administrasi harian.",
+    focus: ["Operasional toko online", "Komunikasi pelanggan", "Administrasi"],
   },
   {
     role: "Student Intern",
     organization: "STIE Pasundan",
-    detail: "Pengalaman kerja praktik dalam lingkungan administrasi.",
+    detail:
+      "Mengikuti praktik kerja dan membantu aktivitas administrasi di lingkungan institusi pendidikan.",
+    focus: ["Dukungan administrasi", "Lingkungan kerja profesional"],
+  },
+];
+
+const supportingExperience = [
+  {
+    title: "Administrasi & dokumentasi",
+    detail: "Terbiasa menangani dokumen dan pekerjaan administratif secara terstruktur.",
+  },
+  {
+    title: "Pengelolaan data",
+    detail: "Pengalaman menggunakan spreadsheet untuk membantu pencatatan dan pengolahan data.",
+  },
+  {
+    title: "Website & konten digital",
+    detail: "Pernah mengerjakan website berbasis WordPress serta kebutuhan konten visual.",
+  },
+  {
+    title: "Komunikasi pelanggan",
+    detail: "Memiliki pengalaman berkomunikasi dengan pelanggan dalam aktivitas toko online.",
   },
 ];
 
@@ -115,9 +140,10 @@ export default function Home() {
               hingga menerapkan autentikasi dan kontrol akses.
             </p>
             <p>
-              Saya terbiasa belajar melalui proyek nyata, bekerja secara
-              terstruktur, dan memperbaiki detail teknis secara bertahap.
-              Pengembangan mobile dengan Flutter masih menjadi area belajar saya.
+              Saya juga membawa pengalaman administrasi, pengelolaan data, dan
+              komunikasi pelanggan ke dalam cara saya memahami kebutuhan
+              pengguna. Pengembangan mobile dengan Flutter masih menjadi area
+              belajar saya.
             </p>
             <div className="social-links">
               <a href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">
@@ -179,7 +205,7 @@ export default function Home() {
         </div>
         <div className="background-grid">
           <div>
-            <p className="column-label">EXPERIENCE</p>
+            <p className="column-label">WORK EXPERIENCE</p>
             <div className="timeline">
               {experience.map((item) => (
                 <article className="timeline-item" key={item.organization}>
@@ -188,7 +214,19 @@ export default function Home() {
                     <h3>{item.role}</h3>
                     <p className="timeline-org">{item.organization}</p>
                     <p className="timeline-detail">{item.detail}</p>
+                    <div className="experience-tags">
+                      {item.focus.map((focus) => <span key={focus}>{focus}</span>)}
+                    </div>
                   </div>
+                </article>
+              ))}
+            </div>
+            <p className="column-label supporting-label">TRANSFERABLE EXPERIENCE</p>
+            <div className="supporting-list">
+              {supportingExperience.map((item) => (
+                <article className="supporting-item" key={item.title}>
+                  <h3>{item.title}</h3>
+                  <p>{item.detail}</p>
                 </article>
               ))}
             </div>
@@ -217,15 +255,26 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="contact-section section-shell" id="contact">
-        <span className="section-index">05 / CONTACT</span>
-        <p className="contact-kicker">Punya ide atau kesempatan menarik?</p>
-        <h2>Let&apos;s make<br /><em>something useful.</em></h2>
-        <a className="contact-link" href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">
-          Connect via GitHub <ArrowUpRight size={17} />
-        </a>
-        <div className="contact-socials">
-          <a href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">GITHUB <ArrowUpRight size={13} /></a>
+      <section className="contact-section" id="contact">
+        <div className="contact-inner">
+          <span className="section-index">05 / CONTACT</span>
+          <div className="contact-layout">
+            <div>
+              <p className="contact-kicker">Punya ide, proyek, atau kesempatan menarik?</p>
+              <h2>Let&apos;s make<br /><em>something useful.</em></h2>
+            </div>
+            <div className="contact-aside">
+              <p>
+                Saya terbuka untuk terhubung, berdiskusi tentang pengembangan
+                web, maupun kesempatan berkolaborasi. Untuk saat ini, hubungi
+                saya melalui profil GitHub.
+              </p>
+              <a className="contact-link" href="https://github.com/mchmdfsl" target="_blank" rel="noreferrer">
+                <Github size={17} /> Connect on GitHub <ArrowUpRight size={17} />
+              </a>
+              <span className="contact-note">GITHUB.COM/MCHMDFSL</span>
+            </div>
+          </div>
         </div>
       </section>
 
