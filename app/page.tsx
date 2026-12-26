@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   ArrowDownRight,
   ArrowUpRight,
@@ -6,6 +7,8 @@ import {
   Mail,
   MoveUpRight,
 } from "lucide-react";
+
+const siteBasePath = process.env.GITHUB_ACTIONS === "true" ? "/Portofolio" : "";
 
 const projects = [
   {
@@ -118,9 +121,14 @@ export default function Home() {
             backend, API, dan pengelolaan data, serta senang belajar lewat proyek
             yang menyelesaikan kebutuhan nyata.
           </p>
-          <a className="text-link" href="#work">
-            Lihat proyek pilihan <ArrowDownRight size={17} />
-          </a>
+          <div className="hero-actions">
+            <a className="text-link" href="#work">
+              Lihat proyek pilihan <ArrowDownRight size={17} />
+            </a>
+            <a className="cv-download" href={`${siteBasePath}/portfolio-assets/CV_Mochamad_Faisal.pdf`} download="CV-Mochamad-Faisal.pdf">
+              Unduh CV <ArrowUpRight size={16} />
+            </a>
+          </div>
         </div>
         <div className="hero-meta">
           <span>BERDOMISILI DI INDONESIA</span>
@@ -187,9 +195,27 @@ export default function Home() {
             </article>
           ))}
         </div>
+        <div className="project-gallery" aria-label="Tangkapan layar Sistem Informasi Alumni">
+          <div className="gallery-heading">
+            <span className="project-type">TAMPILAN APLIKASI</span>
+            <span>Web · Sistem Informasi Alumni</span>
+          </div>
+          <figure>
+            <Image src={`${siteBasePath}/portfolio-assets/1-login-1920x1080.png`} alt="Halaman login Sistem Informasi Alumni" width={1920} height={1080} unoptimized />
+            <figcaption>01 / Halaman login</figcaption>
+          </figure>
+          <figure>
+            <Image src={`${siteBasePath}/portfolio-assets/2-dashboard-1920x1080.png`} alt="Dashboard administrator Sistem Informasi Alumni" width={1920} height={1080} unoptimized />
+            <figcaption>02 / Dashboard administrator</figcaption>
+          </figure>
+          <figure>
+            <Image src={`${siteBasePath}/portfolio-assets/3-buku-alumni-1920x1080.png`} alt="Halaman Buku Alumni dengan daftar dan informasi alumni" width={1920} height={1080} unoptimized />
+            <figcaption>03 / Buku Alumni</figcaption>
+          </figure>
+        </div>
         <p className="private-note">
-          Catatan: source code dan materi internal proyek yang bersifat privat
-          tidak dipublikasikan. Tautan di atas berisi dokumentasi portfolio.
+          Source code dan informasi internal proyek tidak dipublikasikan.
+          Tangkapan layar ditampilkan sebagai gambaran antarmuka aplikasi.
         </p>
       </section>
 
@@ -386,7 +412,6 @@ export default function Home() {
 
       <footer className="site-footer section-shell">
         <span>© 2026 MOCHAMAD FAISAL</span>
-        <span>DIRANCANG DAN DIBANGUN DENGAN TUJUAN.</span>
         <a href="#home">KEMBALI KE ATAS ↑</a>
       </footer>
     </main>
