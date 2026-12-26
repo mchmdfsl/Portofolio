@@ -43,22 +43,25 @@ const experience = [
     role: "Admin Legal",
     organization: "EasyLegal",
     detail:
-      "Menangani kebutuhan administrasi legal dan membantu pengelolaan dokumen agar informasi tersusun dengan rapi.",
-    focus: ["Administrasi dokumen", "Ketelitian data", "Dukungan operasional"],
+      "Mengolah dan merapikan data menggunakan Microsoft Excel untuk mendukung kebutuhan administrasi legal, serta menyiapkan dokumen PDF berbranding untuk klien bisnis.",
+    period: "Jan 2026 — Agu 2026",
+    focus: ["Microsoft Excel", "Pengolahan data", "Dokumen PDF"],
   },
   {
     role: "Admin Online",
     organization: "Kedai Bagaspati",
     detail:
-      "Mendukung operasional toko online, termasuk komunikasi dengan pelanggan dan pengelolaan kebutuhan administrasi harian.",
-    focus: ["Operasional toko online", "Komunikasi pelanggan", "Administrasi"],
+      "Mengelola toko e-commerce, membuat konten dan desain logo untuk pelanggan, membangun website berbasis WordPress, serta menangani administrasi dan komunikasi pelanggan secara online.",
+    period: "Jun 2025 — Des 2025",
+    focus: ["E-commerce", "WordPress", "Konten & komunikasi"],
   },
   {
     role: "Student Intern",
     organization: "STIE Pasundan",
     detail:
-      "Mengikuti praktik kerja dan membantu aktivitas administrasi di lingkungan institusi pendidikan.",
-    focus: ["Dukungan administrasi", "Lingkungan kerja profesional"],
+      "Mengelola jaringan internet kampus dan membantu perbaikan perangkat komputer untuk mendukung kelancaran operasional.",
+    period: "Agu 2024 — Des 2024",
+    focus: ["Jaringan komputer", "Troubleshooting", "Dukungan teknis"],
   },
 ];
 
@@ -307,6 +310,7 @@ export default function Home() {
                   <div>
                     <h3>{item.role}</h3>
                     <p className="timeline-org">{item.organization}</p>
+                    <p className="timeline-period">{item.period}</p>
                     <p className="timeline-detail">{item.detail}</p>
                     <div className="experience-tags">
                       {item.focus.map((focus) => <span key={focus}>{focus}</span>)}
