@@ -107,9 +107,9 @@ export default function Home() {
         <div className="eyebrow"><span className="status-dot" /> PORTFOLIO / 2026</div>
         <p className="hero-kicker">Mahasiswa Teknik Informatika · Mencari kesempatan magang</p>
         <h1>
-          Calon Pengembang
+          Aspiring Software
           <br />
-          <em>Perangkat Lunak.</em>
+          <em>Developer.</em>
         </h1>
         <div className="hero-bottom">
           <p className="hero-copy">
