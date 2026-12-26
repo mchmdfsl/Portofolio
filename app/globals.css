@@ -130,7 +130,7 @@ h1 em, h2 em { color: var(--plum); font-style: normal; }
 .supporting-item h3 { margin: 0 0 6px; font-size: 12px; font-weight: 700; }
 .supporting-item p { margin: 0; color: #a6ada2; font-size: 11px; line-height: 1.7; }
 
-.contact-section { width: 100%; margin: 0; padding: 82px max(32px, calc((100% - 1120px) / 2)) 88px; background: var(--plum-deep); color: var(--paper); position: relative; overflow: hidden; }
+.contact-section { width: 100%; margin: 0; padding: 82px max(32px, calc((100% - 1120px) / 2)) 88px; background: var(--plum-deep); color: var(--ink); position: relative; overflow: hidden; }
 .contact-section::after { content: ""; position: absolute; width: 440px; height: 440px; right: 3%; top: -210px; border: 1px solid rgba(196, 165, 122, .18); border-radius: 50%; box-shadow: 0 0 0 42px rgba(196, 165, 122, .035), 0 0 0 84px rgba(196, 165, 122, .025); pointer-events: none; }
 .contact-inner { width: 100%; max-width: 1120px; margin: 0 auto; position: relative; z-index: 1; }
 .contact-section .section-index { color: #a6ada2; }
@@ -140,8 +140,8 @@ h1 em, h2 em { color: var(--plum); font-style: normal; }
 .contact-section h2 em { color: #c4a57a; }
 .contact-aside { padding-bottom: 5px; }
 .contact-aside > p { margin: 0; color: #bfc5ba; font-size: 12px; line-height: 1.9; }
-.contact-link { display: inline-flex; align-items: center; gap: 12px; margin-top: 25px; padding: 13px 16px; border: 1px solid rgba(229,227,218,.45); color: var(--paper); font-size: 12px; font-weight: 700; transition: background .2s ease, color .2s ease; }
-.contact-link:hover { background: var(--paper); color: var(--plum-deep); }
+.contact-link { display: inline-flex; align-items: center; gap: 12px; margin-top: 25px; padding: 13px 16px; border: 1px solid rgba(229,227,218,.45); color: var(--ink); font-size: 12px; font-weight: 700; transition: background .2s ease, color .2s ease; }
+.contact-link:hover { background: var(--ink); color: var(--plum-deep); }
 .contact-note { display: block; margin-top: 18px; color: #a6ada2; font-size: 9px; }
 .site-footer { min-height: 72px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; color: #a6ada2; font-size: 9px; }
 .site-footer a { color: var(--plum); }
